@@ -8,7 +8,7 @@ export const T = {
     heroDesc:
       "Discover your marriage personality through 20 thoughtfully designed questions. Understand yourself before you understand each other.",
     ctaBtn: "Begin Your Journey",
-    trust1: "20 Questions",
+    trust1: "120 Questions",
     trust2: "Psychologically Designed",
     trust3: "Free & Private",
     trust4: "Bilingual",
@@ -53,7 +53,7 @@ export const T = {
     heroDesc:
       "20 सोच-समझकर बनाए गए प्रश्नों के माध्यम से अपने विवाह व्यक्तित्व की खोज करें।",
     ctaBtn: "अपनी यात्रा शुरू करें",
-    trust1: "20 प्रश्न",
+    trust1: "120 प्रश्न",
     trust2: "मनोवैज्ञानिक रूप से डिज़ाइन",
     trust3: "निःशुल्क और निजी",
     trust4: "द्विभाषी",
